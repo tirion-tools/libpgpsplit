@@ -10,7 +10,7 @@ publish = false
 [dependencies]
 # rPGP, pinned exactly. Only the bzip2 feature: BZip2 via bzip2 0.6 on libbz2-rs-sys (pure Rust, bzip2-1.0.6
 # licence), bounded by MAX_PLAINTEXT like ZIP/ZLIB.
-pgp = { version = "=0.21.1", default-features = false, features = ["bzip2"] }
+pgp = { version = "=0.22.0", default-features = false, features = ["bzip2"] }
 # The operating system's RNG (getrandom(2) with no flags) for key generation, session keys and v6 signature salts, in
 # the rand_core version rPGP's API takes.
 rand_core = { version = "0.6", features = ["getrandom"] }
